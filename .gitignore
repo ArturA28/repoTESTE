@@ -1,0 +1,23 @@
+# Dependências
+node_modules/
+
+# Artefatos gerados pelo Cypress
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Variáveis de ambiente sensíveis
+.env
+.env.local
+
+# Configurações de editor
+.vscode/
+.idea/

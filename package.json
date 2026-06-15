@@ -1,0 +1,23 @@
+{
+  "name": "cypress-workshop",
+  "version": "1.0.0",
+  "description": "Atividade prática de automação com Cypress + Cucumber BDD",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:swag": "cypress run --spec cypress/e2e/login-swag.feature",
+    "cy:run:deltapoint": "cypress run --spec cypress/e2e/site-deltapoint.feature",
+    "cy:run:cadastro": "cypress run --spec cypress/e2e/cadastro-plataforma.feature",
+    "cy:run:login": "cypress run --spec cypress/e2e/login-plataforma.feature"
+  },
+  "devDependencies": {
+    "cypress": "^13.6.0",
+    "@badeball/cypress-cucumber-preprocessor": "^20.1.0",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.2",
+    "esbuild": "^0.20.0"
+  },
+  "cypress-cucumber-preprocessor": {
+    "nonGlobalStepDefinitions": false,
+    "stepDefinitions": "cypress/support/step_definitions/**/*.steps.js"
+  }
+}

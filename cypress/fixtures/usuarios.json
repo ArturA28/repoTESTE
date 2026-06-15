@@ -1,0 +1,20 @@
+{
+  "swag": {
+    "usuarioValido": "standard_user",
+    "senhaValida": "secret_sauce",
+    "usuarioInvalido": "wrong_user",
+    "senhaInvalida": "wrong_pass",
+    "usuarioBloqueado": "locked_out_user"
+  },
+  "plataforma": {
+    "nome": "Maria Oliveira",
+    "email": "maria.oliveira@workshopteste.com",
+    "senha": "Workshop@2024",
+    "telefone": "61999999999"
+  },
+  "deltapoint": {
+    "nome": "João Silva",
+    "email": "joao.silva@workshopteste.com",
+    "mensagem": "Gostaria de mais informações sobre os serviços da Deltapoint. Aguardo contato."
+  }
+}
